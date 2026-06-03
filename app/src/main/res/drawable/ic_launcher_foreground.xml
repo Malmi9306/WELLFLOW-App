@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- WellFlow App Icon - Optimized for Adaptive Icon -->
+    <!-- Main Circle Background -->
+    <path
+        android:pathData="M54,18 A36,36 0 1,1 54,90 A36,36 0 1,1 54,18 Z"
+        android:fillColor="#6366F1"/>
+    
+    <!-- Inner Circle -->
+    <path
+        android:pathData="M54,27 A27,27 0 1,1 54,81 A27,27 0 1,1 54,27 Z"
+        android:fillColor="#8B5CF6"/>
+    
+    <!-- Wellness Symbol - Stylized Leaf -->
+    <path
+        android:pathData="M54,40 L50,48 C47,54 47,60 50,63 C54,66 58,66 62,63 C65,60 65,54 62,48 L58,40 Z"
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="0.5"
+        android:strokeColor="#E0FFFFFF"/>
+    
+    <!-- Flow Symbol - Stylized Wave -->
+    <path
+        android:pathData="M42,72 Q45,69 48,72 Q51,75 54,72 Q57,69 60,72 Q63,75 66,72"
+        android:strokeWidth="2"
+        android:strokeColor="#FECDD3"
+        android:strokeLineCap="round"/>
+    
+    <!-- Center Dot -->
+    <path
+        android:pathData="M54,54 A2,2 0 1,1 54,58 A2,2 0 1,1 54,54 Z"
+        android:fillColor="#FFFFFF"/>
+    
+    <!-- Decorative Elements -->
+    <path
+        android:pathData="M36,36 A4,4 0 1,1 36,44 A4,4 0 1,1 36,36 Z"
+        android:fillColor="#FECDD3"
+        android:alpha="0.7"/>
+    
+    <path
+        android:pathData="M72,72 A4,4 0 1,1 72,80 A4,4 0 1,1 72,72 Z"
+        android:fillColor="#FECDD3"
+        android:alpha="0.7"/>
+</vector>

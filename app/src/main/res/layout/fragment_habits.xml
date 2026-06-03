@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/modern_habit_bg">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Ultra Modern Header with Glassmorphism -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/modern_header_glassmorphism"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:paddingTop="40dp"
+                android:paddingBottom="40dp"
+                android:elevation="8dp">
+
+                <!-- Floating Particles Background -->
+                <View
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/floating_particle_habit_1"
+                    android:layout_alignParentTop="true"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="30dp"
+                    android:alpha="0.3" />
+
+                <View
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/floating_particle_habit_2"
+                    android:layout_alignParentTop="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginTop="60dp"
+                    android:layout_marginStart="40dp"
+                    android:alpha="0.4" />
+
+                <!-- Main Content -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="20dp">
+
+                    <!-- Greeting with Modern Typography -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Daily Habits"
+                        android:textColor="@color/white"
+                        android:textSize="32sp"
+                        android:fontFamily="serif"
+                        android:letterSpacing="0.05"
+                        android:shadowColor="#80000000"
+                        android:shadowDx="2"
+                        android:shadowDy="2"
+                        android:shadowRadius="4"
+                        android:textStyle="italic" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Build consistency, achieve greatness"
+                        android:textColor="#F0FFFFFF"
+                        android:textSize="16sp"
+                        android:fontFamily="monospace"
+                        android:layout_marginTop="8dp"
+                        android:letterSpacing="0.02" />
+
+                    <!-- Ultra Modern Progress Card with Glassmorphism -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="32dp"
+                        app:cardCornerRadius="24dp"
+                        app:cardElevation="12dp"
+                        app:cardBackgroundColor="@color/white"
+                        app:strokeWidth="1dp"
+                        app:strokeColor="#20FFFFFF">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="28dp"
+                            android:background="@drawable/modern_progress_card_bg">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="TODAY'S PROGRESS"
+                                        android:textColor="@color/text_secondary"
+                                        android:textSize="12sp"
+                                        android:fontFamily="monospace"
+                                        android:letterSpacing="0.1"
+                                        android:textAllCaps="true" />
+
+                                    <TextView
+                                        android:id="@+id/tvProgress"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="0%"
+                                        android:textColor="@color/primary"
+                                        android:textSize="56sp"
+                                        android:fontFamily="serif"
+                                        android:layout_marginTop="8dp"
+                                        android:textStyle="bold"
+                                        android:shadowColor="#40000000"
+                                        android:shadowDx="1"
+                                        android:shadowDy="1"
+                                        android:shadowRadius="2" />
+
+                                </LinearLayout>
+
+                                <!-- Modern Circular Progress -->
+                                <RelativeLayout
+                                    android:layout_width="100dp"
+                                    android:layout_height="100dp"
+                                    android:layout_marginStart="16dp">
+
+                                    <!-- Background Circle -->
+                                    <View
+                                        android:layout_width="100dp"
+                                        android:layout_height="100dp"
+                                        android:background="@drawable/modern_progress_circle_bg"
+                                        android:layout_centerInParent="true" />
+
+                                    <!-- Progress Circle -->
+                                    <View
+                                        android:id="@+id/progressCircle"
+                                        android:layout_width="100dp"
+                                        android:layout_height="100dp"
+                                        android:background="@drawable/modern_progress_circle"
+                                        android:layout_centerInParent="true" />
+
+                                    <!-- Center Icon -->
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="🎯"
+                                        android:textSize="48sp"
+                                        android:layout_centerInParent="true" />
+
+                                </RelativeLayout>
+
+                            </LinearLayout>
+
+                            <!-- Ultra Modern Progress Bar -->
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="24dp">
+
+                                <!-- Background -->
+                                <View
+                                    android:layout_width="match_parent"
+                                    android:layout_height="16dp"
+                                    android:background="@drawable/modern_progress_bar_bg"
+                                    android:layout_centerInParent="true" />
+
+                                <!-- Progress -->
+                                <View
+                                    android:id="@+id/progressBarFill"
+                                    android:layout_width="0dp"
+                                    android:layout_height="16dp"
+                                    android:background="@drawable/modern_progress_bar_fill"
+                                    android:layout_alignParentStart="true"
+                                    android:layout_centerVertical="true" />
+
+                                <!-- Glow Effect -->
+                                <View
+                                    android:layout_width="match_parent"
+                                    android:layout_height="20dp"
+                                    android:background="@drawable/modern_progress_bar_glow"
+                                    android:layout_centerInParent="true"
+                                    android:alpha="0.3" />
+
+                            </RelativeLayout>
+
+                        </LinearLayout>
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+            <!-- Modern Section Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:paddingTop="32dp"
+                android:paddingBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Your Habits"
+                    android:textColor="@color/text_primary"
+                    android:textSize="24sp"
+                    android:fontFamily="serif"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.02" />
+
+                <!-- Modern Filter Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Filter"
+                    android:textSize="12sp"
+                    android:textColor="@color/primary"
+                    android:backgroundTint="@color/white"
+                    app:cornerRadius="20dp"
+                    app:elevation="2dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="@color/primary"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp" />
+
+            </LinearLayout>
+
+            <!-- Habits List -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewHabits"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="120dp"
+                android:clipToPadding="false"
+                android:overScrollMode="never" />
+
+            <!-- Ultra Modern Empty State -->
+            <LinearLayout
+                android:id="@+id/tvEmptyState"
+                android:layout_width="match_parent"
+                android:layout_height="400dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:visibility="gone"
+                android:padding="40dp"
+                android:background="@drawable/modern_empty_state_bg">
+
+                <!-- Floating Animation Container -->
+                <RelativeLayout
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_centerHorizontal="true">
+
+                    <!-- Background Glow -->
+                    <View
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:background="@drawable/modern_empty_glow"
+                        android:layout_centerInParent="true"
+                        android:alpha="0.3" />
+
+                    <!-- Main Icon -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✨"
+                        android:textSize="80sp"
+                        android:layout_centerInParent="true" />
+
+                </RelativeLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No habits yet"
+                    android:textColor="@color/text_primary"
+                    android:textSize="24sp"
+                    android:fontFamily="serif"
+                    android:textStyle="bold"
+                    android:layout_marginTop="24dp"
+                    android:letterSpacing="0.02" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Start your journey by creating your first habit"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="16sp"
+                    android:fontFamily="monospace"
+                    android:gravity="center"
+                    android:layout_marginTop="12dp"
+                    android:letterSpacing="0.01" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Ultra Modern Floating Action Button -->
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/fabAddHabit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="28dp"
+        android:text="Add Habit"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:fontFamily="monospace"
+        android:contentDescription="@string/add_habit"
+        app:icon="@android:drawable/ic_input_add"
+        app:iconTint="@color/white"
+        app:backgroundTint="@color/primary"
+        app:elevation="12dp"
+        app:borderWidth="0dp"
+        app:cornerRadius="28dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+

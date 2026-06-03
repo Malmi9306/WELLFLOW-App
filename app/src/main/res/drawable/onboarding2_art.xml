@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="400dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M200,50 C300,50 350,100 350,200 C350,300 300,350 200,350 C100,350 50,300 50,200 C50,100 100,50 200,50 Z" />
+    
+    <!-- Main Rocket Body -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M200,80 L180,320 L220,320 Z" />
+    
+    <!-- Rocket Nose -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M200,80 L190,60 L210,60 Z" />
+    
+    <!-- Rocket Wings -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M180,280 L160,300 L180,320 Z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M220,280 L240,300 L220,320 Z" />
+    
+    <!-- Rocket Window -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M200,150 C210,140 220,140 220,150 C220,160 210,160 200,150 C190,160 180,160 180,150 C180,140 190,140 200,150 Z" />
+    
+    <!-- Rocket Flame -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M200,320 L190,360 L200,350 L210,360 Z" />
+    
+    <!-- Stars -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M80,100 L85,110 L95,110 L87,117 L90,127 L80,120 L70,127 L73,117 L65,110 L75,110 Z" />
+    
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M320,150 L325,160 L335,160 L327,167 L330,177 L320,170 L310,177 L313,167 L305,160 L315,160 Z" />
+    
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M100,250 L105,260 L115,260 L107,267 L110,277 L100,270 L90,277 L93,267 L85,260 L95,260 Z" />
+    
+    <!-- Clouds -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,200 C60,190 80,190 90,200 C100,190 120,190 130,200 C120,210 100,210 90,200 C80,210 60,210 50,200 Z" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M270,120 C280,110 300,110 310,120 C320,110 340,110 350,120 C340,130 320,130 310,120 C300,130 280,130 270,120 Z" />
+    
+    <!-- Success Checkmark -->
+    <path
+        android:fillColor="#4CAF50"
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="8"
+        android:pathData="M200,250 L220,270 L240,250" />
+    
+    <!-- Decorative Elements -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M120,80 C128,72 136,72 136,80 C136,88 128,88 120,80 C112,88 104,88 104,80 C104,72 112,72 120,80 Z" />
+    
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M280,280 C286,274 292,274 292,280 C292,286 286,286 280,280 C274,286 268,286 268,280 C268,274 274,274 280,280 Z" />
+    
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M80,300 C87,293 94,293 94,300 C94,307 87,307 80,300 C73,307 66,307 66,300 C66,293 73,293 80,300 Z" />
+    
+</vector>

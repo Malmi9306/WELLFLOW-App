@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions for notifications and alarms -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    
+    <!-- Sensor permission for step counter (optional advanced feature) -->
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.stepcounter" android:required="false" />
+
+    <application
+        android:name=".WellFlowApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WellFlow"
+        tools:targetApi="31">
+        
+        <!-- Splash Screen Activity (Entry Point) -->
+        <activity
+            android:name="com.wellflow.app.ui.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.WellFlow.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Onboarding Activity -->
+        <activity
+            android:name="com.wellflow.app.ui.onboarding.OnboardingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WellFlow" />
+
+        <!-- Sign In Activity -->
+        <activity
+            android:name="com.wellflow.app.ui.auth.SignInActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WellFlow" />
+
+        <!-- Sign Up Activity -->
+        <activity
+            android:name="com.wellflow.app.ui.auth.SignUpActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WellFlow" />
+
+        <!-- Main Activity -->
+        <activity
+            android:name="com.wellflow.app.ui.main.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WellFlow" />
+
+        <!-- Account Activity -->
+        <activity
+            android:name="com.wellflow.app.ui.account.AccountActivity"
+            android:exported="false"
+            android:theme="@style/Theme.WellFlow" />
+
+        <!-- Home Screen Widget -->
+        <receiver
+            android:name="com.wellflow.app.widget.HabitWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/habit_widget_info" />
+        </receiver>
+
+        <!-- Work Manager for Hydration Reminders -->
+        <receiver
+            android:name="com.wellflow.app.notification.BootReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>
+

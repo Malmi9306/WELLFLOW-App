@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/ultra_modern_hydration_dialog_bg"
+    android:padding="32dp">
+
+    <!-- Ultra Modern Floating Particles -->
+    <View
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:background="@drawable/ultra_hydration_particle_1"
+        android:alpha="0.4"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="30dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <View
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:background="@drawable/ultra_hydration_particle_2"
+        android:alpha="0.5"
+        android:layout_marginTop="80dp"
+        android:layout_marginStart="40dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <View
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="@drawable/ultra_hydration_particle_3"
+        android:alpha="0.3"
+        android:layout_marginTop="120dp"
+        android:layout_marginEnd="60dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Modern Header -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Ultra Modern Icon Container -->
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp">
+
+            <!-- Ultra Outer Glow Ring -->
+            <View
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                android:background="@drawable/ultra_hydration_outer_glow"
+                android:alpha="0.3"
+                android:layout_centerInParent="true" />
+
+            <!-- Ultra Middle Glow Ring -->
+            <View
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:background="@drawable/ultra_hydration_middle_glow"
+                android:alpha="0.4"
+                android:layout_centerInParent="true" />
+
+            <!-- Ultra Inner Glow Ring -->
+            <View
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:background="@drawable/ultra_hydration_inner_glow"
+                android:alpha="0.5"
+                android:layout_centerInParent="true" />
+
+            <!-- Icon Background -->
+            <View
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/ultra_hydration_icon_bg"
+                android:layout_centerInParent="true" />
+
+            <!-- Ultra Water Drop Icon -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💧"
+                android:textSize="64sp"
+                android:layout_centerInParent="true"
+                android:shadowColor="#60000000"
+                android:shadowDx="3"
+                android:shadowDy="3"
+                android:shadowRadius="6" />
+
+            <!-- Floating Decorative Elements -->
+            <View
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:background="@drawable/ultra_hydration_decorative_1"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="30dp" />
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="12dp"
+                android:background="@drawable/ultra_hydration_decorative_2"
+                android:layout_alignParentBottom="true"
+                android:layout_alignParentStart="true"
+                android:layout_marginBottom="25dp"
+                android:layout_marginStart="35dp" />
+
+            <View
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:background="@drawable/ultra_hydration_decorative_3"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentStart="true"
+                android:layout_marginTop="60dp"
+                android:layout_marginStart="15dp" />
+
+        </RelativeLayout>
+
+        <!-- Ultra Modern Title -->
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+
+            <!-- Title Background Glow -->
+            <View
+                android:layout_width="280dp"
+                android:layout_height="60dp"
+                android:background="@drawable/ultra_hydration_title_glow"
+                android:alpha="0.3"
+                android:layout_centerInParent="true" />
+
+            <!-- Title Text -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add Hydration"
+                android:textColor="@color/primary"
+                android:textSize="36sp"
+                android:fontFamily="serif"
+                android:textStyle="bold"
+                android:letterSpacing="0.03"
+                android:shadowColor="#50000000"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowRadius="4"
+                android:layout_centerInParent="true" />
+
+        </RelativeLayout>
+
+        <!-- Ultra Modern Subtitle -->
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <!-- Subtitle Background -->
+            <View
+                android:layout_width="320dp"
+                android:layout_height="40dp"
+                android:background="@drawable/ultra_hydration_subtitle_bg"
+                android:alpha="0.2"
+                android:layout_centerInParent="true" />
+
+            <!-- Subtitle Text -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Track your water intake for better health"
+                android:textColor="@color/text_secondary"
+                android:textSize="18sp"
+                android:fontFamily="monospace"
+                android:letterSpacing="0.02"
+                android:shadowColor="#20000000"
+                android:shadowDx="1"
+                android:shadowDy="1"
+                android:shadowRadius="2"
+                android:layout_centerInParent="true" />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <!-- Ultra Modern Input Section -->
+    <LinearLayout
+        android:id="@+id/inputSection"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/ultra_modern_hydration_input_bg"
+        android:padding="32dp"
+        android:layout_marginBottom="32dp"
+        app:layout_constraintTop_toBottomOf="@id/header"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Ultra Modern Amount Input -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <!-- Input Background Glow -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:background="@drawable/ultra_hydration_input_glow"
+                android:alpha="0.2"
+                android:layout_centerInParent="true" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilAmount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Amount (ml)"
+                app:startIconDrawable="@drawable/ultra_ic_water_drop"
+                app:boxStrokeColor="@color/water_blue"
+                app:hintTextColor="@color/text_secondary"
+                app:boxBackgroundColor="@color/white"
+                app:boxCornerRadiusTopStart="20dp"
+                app:boxCornerRadiusTopEnd="20dp"
+                app:boxCornerRadiusBottomStart="20dp"
+                app:boxCornerRadiusBottomEnd="20dp"
+                app:endIconMode="clear_text"
+                app:startIconTint="@color/water_blue"
+                app:endIconTint="@color/text_secondary">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etAmount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:textSize="20sp"
+                    android:fontFamily="monospace"
+                    android:textColor="@color/text_primary"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:paddingTop="16dp"
+                    android:paddingBottom="16dp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </RelativeLayout>
+
+        <!-- Ultra Modern Quick Amount Section -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <!-- Quick Add Background -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:background="@drawable/ultra_hydration_quick_bg"
+                android:alpha="0.15"
+                android:layout_centerInParent="true" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <!-- Quick Add Label -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Quick Add"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="16sp"
+                    android:fontFamily="monospace"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="16dp"
+                    android:shadowColor="#20000000"
+                    android:shadowDx="1"
+                    android:shadowDy="1"
+                    android:shadowRadius="2" />
+
+                <!-- Quick Add Buttons -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn100ml"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="100ml"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:fontFamily="monospace"
+                        android:textStyle="bold"
+                        android:layout_marginEnd="8dp"
+                        android:paddingTop="12dp"
+                        android:paddingBottom="12dp"
+                        app:backgroundTint="@color/water_blue"
+                        app:cornerRadius="16dp"
+                        app:icon="@drawable/ultra_ic_water_drop"
+                        app:iconGravity="textStart"
+                        app:iconSize="18dp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn250ml"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="250ml"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:fontFamily="monospace"
+                        android:textStyle="bold"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:paddingTop="12dp"
+                        android:paddingBottom="12dp"
+                        app:backgroundTint="@color/water_blue"
+                        app:cornerRadius="16dp"
+                        app:icon="@drawable/ultra_ic_water_drop"
+                        app:iconGravity="textStart"
+                        app:iconSize="18dp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn500ml"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="500ml"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:fontFamily="monospace"
+                        android:textStyle="bold"
+                        android:layout_marginStart="8dp"
+                        android:paddingTop="12dp"
+                        android:paddingBottom="12dp"
+                        app:backgroundTint="@color/water_blue"
+                        app:cornerRadius="16dp"
+                        app:icon="@drawable/ultra_ic_water_drop"
+                        app:iconGravity="textStart"
+                        app:iconSize="18dp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+        <!-- Ultra Modern Time Input -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Time Input Background Glow -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:background="@drawable/ultra_hydration_input_glow"
+                android:alpha="0.15"
+                android:layout_centerInParent="true" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Time (optional)"
+                app:startIconDrawable="@drawable/ultra_ic_time"
+                app:boxStrokeColor="@color/water_blue"
+                app:hintTextColor="@color/text_secondary"
+                app:boxBackgroundColor="@color/white"
+                app:boxCornerRadiusTopStart="20dp"
+                app:boxCornerRadiusTopEnd="20dp"
+                app:boxCornerRadiusBottomStart="20dp"
+                app:boxCornerRadiusBottomEnd="20dp"
+                app:startIconTint="@color/water_blue">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="time"
+                    android:textSize="20sp"
+                    android:fontFamily="monospace"
+                    android:textColor="@color/text_primary"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:paddingTop="16dp"
+                    android:paddingBottom="16dp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <!-- Ultra Modern Action Buttons -->
+    <RelativeLayout
+        android:id="@+id/actionButtons"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/inputSection"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- Action Buttons Background -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:background="@drawable/ultra_hydration_action_bg"
+            android:alpha="0.1"
+            android:layout_centerInParent="true" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="16dp">
+
+            <!-- Ultra Modern Cancel Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCancel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Cancel"
+                android:textColor="@color/text_secondary"
+                android:textSize="18sp"
+                android:fontFamily="monospace"
+                android:textStyle="bold"
+                android:layout_marginEnd="16dp"
+                android:paddingTop="16dp"
+                android:paddingBottom="16dp"
+                app:backgroundTint="@color/white"
+                app:strokeColor="@color/divider"
+                app:strokeWidth="2dp"
+                app:cornerRadius="20dp"
+                app:icon="@drawable/ultra_ic_close"
+                app:iconGravity="textStart"
+                app:iconSize="20dp" />
+
+            <!-- Ultra Modern Add Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAdd"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Add Water"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:fontFamily="monospace"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"
+                android:paddingTop="16dp"
+                android:paddingBottom="16dp"
+                app:backgroundTint="@color/water_blue"
+                app:cornerRadius="20dp"
+                app:icon="@drawable/ultra_ic_water_drop"
+                app:iconGravity="textStart"
+                app:iconSize="20dp" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

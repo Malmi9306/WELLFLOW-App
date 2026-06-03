@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tablet specific dimensions -->
+    <dimen name="card_margin">24dp</dimen>
+    <dimen name="padding_normal">24dp</dimen>
+    <dimen name="text_title">28sp</dimen>
+    <dimen name="text_subtitle">18sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+</resources>
+
+

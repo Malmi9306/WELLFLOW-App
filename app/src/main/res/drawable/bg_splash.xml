@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Main Background Gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#1E1B4B"
+                android:centerColor="#312E81"
+                android:endColor="#4C1D95"
+                android:type="linear" />
+        </shape>
+    </item>
+    
+    <!-- Secondary Gradient Overlay -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="45"
+                android:startColor="#6366F1"
+                android:centerColor="#8B5CF6"
+                android:endColor="#EC4899"
+                android:type="linear" />
+        </shape>
+    </item>
+    
+    <!-- Subtle Pattern Overlay -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#15FFFFFF" />
+        </shape>
+    </item>
+    
+    <!-- Radial Glow Effect -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:startColor="#20FFFFFF"
+                android:centerColor="#00FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="radial"
+                android:gradientRadius="400dp" />
+        </shape>
+    </item>
+</layer-list>
+

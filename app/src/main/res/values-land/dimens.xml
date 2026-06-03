@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Landscape orientation specific dimensions -->
+    <dimen name="card_margin">12dp</dimen>
+    <dimen name="padding_normal">12dp</dimen>
+</resources>
+
+
